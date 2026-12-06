@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="apple-mobile-web-app-title" content="海況メモ">
-  <title>海況メモ</title>
-  <script>
-    var base = 'https://script.google.com/macros/s/AKfycbz3DRElCHCOtwmlCE6k1dmtNC2l_bIB-UR4B2IKdlORYLfSgoFL6-uuZUQWT41-Mb5n/exec';
-    location.replace(base + (location.search || ''));
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海況メモ</title>
+<style>html,body{margin:0;padding:0;height:100%;}iframe{border:0;width:100%;height:100%;display:block;}</style>
 </head>
 <body>
-  <p><a href="https://script.google.com/macros/s/AKfycbz3DRElCHCOtwmlCE6k1dmtNC2l_bIB-UR4B2IKdlORYLfSgoFL6-uuZUQWT41-Mb5n/exec">海況メモを開く</a></p>
+<iframe id="app" allow="geolocation; camera"></iframe>
+<script>
+var base = 'https://script.google.com/macros/s/AKfycbz3DRElCHCOtwmlCE6k1dmtNC2l_bIB-UR4B2IKdlORYLfSgoFL6-uuZUQWT41-Mb5n/exec';
+document.getElementById('app').src = base + (location.search || '');
+</script>
 </body>
 </html>
