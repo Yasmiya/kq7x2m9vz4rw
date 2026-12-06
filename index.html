@@ -4,13 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>海況メモ</title>
-<style>html,body{margin:0;padding:0;height:100%;}iframe{border:0;width:100%;height:100%;display:block;}</style>
 </head>
 <body>
-<iframe id="app" allow="geolocation; camera"></iframe>
 <script>
 var base = 'https://script.google.com/macros/s/AKfycbz3DRElCHCOtwmlCE6k1dmtNC2l_bIB-UR4B2IKdlORYLfSgoFL6-uuZUQWT41-Mb5n/exec';
-document.getElementById('app').src = base + (location.search || '');
+location.replace(base + (location.search || ''));
 </script>
 </body>
 </html>
